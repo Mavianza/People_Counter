@@ -1,0 +1,19 @@
+# Lingkungan Virtual Python
+venv/
+.mypy_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# File Model dan data besar
+*.pt
+*.onnx
+*.weights
+*.data
+*.h5
+
+# Log dan Cache VS Code, Python
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
